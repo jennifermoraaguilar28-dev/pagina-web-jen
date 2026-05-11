@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuidado del Cabello</title>
+
+    <!-- Tipografía -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:'Poppins', sans-serif;
+            background: linear-gradient(to bottom, #fce4ec, #f8bbd0);
+            color:#444;
+        }
+
+        header{
+            background: linear-gradient(90deg, #ec407a, #ab47bc);
+            color:white;
+            text-align:center;
+            padding:40px;
+            font-size:40px;
+            font-weight:bold;
+            letter-spacing:2px;
+            text-shadow:2px 2px 5px rgba(0,0,0,0.3);
+            border-bottom-left-radius:30px;
+            border-bottom-right-radius:30px;
+        }
+
+        section{
+            background:white;
+            margin:25px;
+            padding:25px;
+            border-radius:20px;
+            box-shadow:0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        h2{
+            color:#d81b60;
+            margin-bottom:15px;
+            border-left:8px solid #ab47bc;
+            padding-left:10px;
+        }
+
+        p, li{
+            font-size:17px;
+            line-height:1.8;
+        }
+
+        img{
+            width:280px;
+            height:190px;
+            object-fit:cover;
+            border-radius:15px;
+            margin:10px;
+            transition:0.4s;
+            box-shadow:0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        img:hover{
+            transform:scale(1.05);
+        }
+
+        .productos{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+        }
+
+        .producto{
+            background:#fce4ec;
+            border:3px solid #ce93d8;
+            border-radius:20px;
+            width:300px;
+            margin:15px;
+            padding:15px;
+            text-align:center;
+            transition:0.4s;
+        }
+
+        .producto:hover{
+            transform:translateY(-8px);
+            box-shadow:0 8px 15px rgba(0,0,0,0.2);
+        }
+
+        ul{
+            padding-left:25px;
+        }
+
+        /* Caja de comentarios */
+        .comentarios{
+            background:white;
+            margin:25px;
+            padding:25px;
+            border-radius:20px;
+            box-shadow:0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .comentarios input,
+        .comentarios textarea{
+            width:100%;
+            padding:12px;
+            margin-top:10px;
+            margin-bottom:20px;
+            border-radius:10px;
+            border:2px solid #ce93d8;
+            font-family:'Poppins', sans-serif;
+            font-size:15px;
+        }
+
+        .comentarios button{
+            background:linear-gradient(90deg, #ec407a, #ab47bc);
+            color:white;
+            border:none;
+            padding:12px 25px;
+            border-radius:10px;
+            font-size:16px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .comentarios button:hover{
+            background:linear-gradient(90deg, #d81b60, #8e24aa);
+            transform:scale(1.05);
+        }
+
+        footer{
+            background:#ab47bc;
+            color:white;
+            text-align:center;
+            padding:20px;
+            font-size:18px;
+            font-weight:bold;
+            margin-top:30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    ✨ Cuidado del Cabello ✨
+</header>
+
+<section>
+    <h2>¿Qué es el cuidado del cabello?</h2>
+    <p>
+        El cuidado del cabello consiste en mantenerlo limpio, hidratado y fuerte mediante hábitos saludables,
+        buena alimentación y el uso de productos adecuados según el tipo de cabello.
+        Un cabello sano refleja bienestar, higiene y autoestima.
+    </p>
+</section>
+
+<section>
+    <h2>Importancia del cuidado del cabello</h2>
+    <p>
+        Cuidar el cabello ayuda a prevenir la caída, el frizz, la resequedad y el daño causado por químicos o calor.
+        Además, mejora la apariencia y protege el cuero cabelludo.
+    </p>
+
+    <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1" alt="Cabello saludable">
+
+    <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e" alt="Mujer cuidando su cabello">
+</section>
+
+<section>
+    <h2>Tipos de cabello</h2>
+
+    <ul>
+        <li>Cabello liso</li>
+        <li>Cabello ondulado</li>
+        <li>Cabello rizado</li>
+        <li>Cabello afro</li>
+        <li>Cabello graso</li>
+        <li>Cabello seco</li>
+        <li>Cabello mixto</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Rutina básica</h2>
+
+    <ul>
+        <li>Lavar el cabello 2 o 3 veces por semana</li>
+        <li>Usar shampoo adecuado</li>
+        <li>Aplicar acondicionador</li>
+        <li>Usar mascarilla capilar</li>
+        <li>Evitar exceso de calor</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Productos recomendados</h2>
+
+    <div class="productos">
+
+        <div class="producto">
+            <h3>Shampoo</h3>
+
+            <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883" alt="Shampoo">
+
+            <p><b>Ventajas:</b> Limpia profundamente.</p>
+            <p><b>Desventajas:</b> Puede resecar.</p>
+        </div>
+
+        <div class="producto">
+            <h3>Acondicionador</h3>
+
+            <img src="https://images.ctfassets.net/a8l3ylu84syn/2OihgmQVmC0Z1SFUvMhMh3/52958ca52cd8d8965c2d67d617b99afa/1.webp?fm=webp&q=75" alt="Acondicionador">
+
+            <p><b>Ventajas:</b> Suaviza el cabello.</p>
+            <p><b>Desventajas:</b> Puede apelmazar.</p>
+        </div>
+
+        <div class="producto">
+            <h3>Mascarilla Capilar</h3>
+
+            <img src="https://vader-prod.s3.amazonaws.com/1731786149-mascarilla-pelo-seco-6738f5283c941.jpg" alt="Mascarilla">
+
+            <p><b>Ventajas:</b> Repara daños.</p>
+            <p><b>Desventajas:</b> Tarda en aplicarse.</p>
+        </div>
+
+        <div class="producto">
+            <h3>Aceites Naturales</h3>
+
+            <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15" alt="Aceites">
+
+            <p><b>Ventajas:</b> Nutren y dan brillo.</p>
+            <p><b>Desventajas:</b> Pueden engrasar.</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Consejos importantes</h2>
+
+    <ul>
+        <li>No usar agua muy caliente</li>
+        <li>Evitar peinados apretados</li>
+        <li>Recortar puntas cada 2 meses</li>
+        <li>Usar protector térmico</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Alimentación y salud del cabello</h2>
+
+    <p>
+        Una buena alimentación rica en vitaminas, proteínas y minerales ayuda a fortalecer el cabello,
+        promover su crecimiento y darle brillo natural.
+    </p>
+</section>
+
+<section>
+    <h2>Errores comunes</h2>
+
+    <ul>
+        <li>Usar mucho calor</li>
+        <li>No hidratar el cabello</li>
+        <li>Usar productos incorrectos</li>
+        <li>Lavar demasiado el cabello</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Conclusión</h2>
+
+    <p>
+        El cuidado del cabello es fundamental para mantenerlo fuerte, brillante y saludable.
+        Con buenos hábitos y productos adecuados es posible mejorar su apariencia y bienestar.
+    </p>
+</section>
+
+</section>
+
+<!-- Páginas recomendadas -->
+<section>
+    <h2>🌐 Páginas recomendadas</h2>
+
+    <p>
+        Visita esta página recomendada sobre cuidado del cabello y belleza:
+    </p>
+
+    <a href="https://www.facebook.com/share/p/18jq4xyJq4/" target="_blank"
+       style="
+       display:inline-block;
+       margin-top:15px;
+       background:linear-gradient(90deg,#ec407a,#ab47bc);
+       color:white;
+       padding:12px 20px;
+       border-radius:10px;
+       text-decoration:none;
+       font-weight:bold;
+       transition:0.3s;
+       ">
+
+<!-- Páginas recomendadas -->
+<section>
+    <h2>🌐 Páginas recomendadas</h2>
+
+    <p>
+        Visita estas páginas recomendadas sobre cuidado del cabello y belleza:
+    </p>
+
+    <a href="https://www.facebook.com/share/p/18jq4xyJq4/" target="_blank"
+       style="
+       display:inline-block;
+       margin-top:15px;
+       margin-right:10px;
+       background:linear-gradient(90deg,#ec407a,#ab47bc);
+       color:white;
+       padding:12px 20px;
+       border-radius:10px;
+       text-decoration:none;
+       font-weight:bold;
+       ">
+       Página recomendada 1
+    </a>
+
+    <a href="https://www.facebook.com/share/p/1Km9f5FvBw/" target="_blank"
+       style="
+       display:inline-block;
+       margin-top:15px;
+       background:linear-gradient(90deg,#8e24aa,#d81b60);
+       color:white;
+       padding:12px 20px;
+       border-radius:10px;
+       text-decoration:none;
+       font-weight:bold;
+       ">
+       Página recomendada 2
+    </a>
+</section>
+
+<!-- Páginas recomendadas -->
+<section>
+    <h2>🌐 Páginas recomendadas</h2>
+
+    <p>
+        Visita estas páginas y videos recomendados sobre cuidado del cabello y belleza:
+    </p>
+
+    <a href="https://www.facebook.com/share/p/18jq4xyJq4/" target="_blank"
+       style="
+       display:inline-block;
+       margin-top:15px;
+       margin-right:10px;
+       background:linear-gradient(90deg,#ec407a,#ab47bc);
+       color:white;
+       padding:12px 20px;
+       border-radius:10px;
+       text-decoration:none;
+       font-weight:bold;
+       ">
+       Página recomendada 1
+    </a>
+
+    <a href="https://www.facebook.com/share/p/1Km9f5FvBw/" target="_blank"
+       style="
+       display:inline-block;
+       margin-top:15px;
+       margin-right:10px;
+       background:linear-gradient(90deg,#8e24aa,#d81b60);
+       color:white;
+       padding:12px 20px;
+       border-radius:10px;
+       text-decoration:none;
+       font-weight:bold;
+       ">
+       Página recomendada 2
+    </a>
+
+    <a href="https://www.facebook.com/share/r/18onv7FNU4/" target="_blank"
+       style="
+       display:inline-block;
+       margin-top:15px;
+       background:linear-gradient(90deg,#ff4081,#7b1fa2);
+       color:white;
+       padding:12px 20px;
+       border-radius:10px;
+       text-decoration:none;
+       font-weight:bold;
+       ">
+       Video recomendado
+    </a>
+</section>
+       Ir a la página de Facebook
+    </a>
+</section>
+
+
+<!-- Caja de comentarios -->
+<section class="comentarios">
+    <h2>💬 Caja de Comentarios</h2>
+
+    <form>
+        <label>Nombre:</label>
+        <input type="text" placeholder="Escribe tu nombre">
+
+        <label>Comentario:</label>
+        <textarea rows="5" placeholder="Escribe tu comentario aquí..."></textarea>
+
+        <button type="submit">Enviar Comentario</button>
+    </form>
+</section>
+
+<footer>
+    Jennifer Mora Aguilar
+</footer>
+
+</body>
+</html>
+
+
+
+
